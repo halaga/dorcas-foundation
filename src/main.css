@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Project custom utilities + fixed page background */
+:root{
+  --gold: #C5A200;
+  --charcoal: #2c2c2c;
+}
+
+/* fixed page background - replace bg-fixed.jpg with your chosen texture */
+body {
+  background-image: url('/src/assets/images/bg-fixed.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+/* small utility classes */
+.text-gold { color: var(--gold); }
+.bg-gold { background-color: var(--gold); }
+.text-charcoal { color: var(--charcoal); }
+
+/* Make hero overlay translucent and let content clickable */
+.hero-overlay {
+  background: linear-gradient(90deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.15) 100%);
+}
+
+/* Card background for mission/vision */
+.card-muted {
+  background: rgba(248,250,252,0.9); /* slightly off-white / light grey */
+}
+
+/* small progress bar */
+.progress-wrap {
+  background: rgba(0,0,0,0.06);
+  border-radius: 999px;
+  height: 14px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), #f2d75a);
+}
